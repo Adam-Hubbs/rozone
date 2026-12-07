@@ -10,9 +10,9 @@ publish = false
 
 [workspace.dependencies]
 # Pin biome_rowan to the biome rev Air's Cargo.lock uses; air_r_syntax types must match biome_rowan's.
-air_r_parser = { git = "https://github.com/posit-dev/air", rev = "1fb34aa2eecc7ac187c2b661a9044c99e9551aaa" }
-air_r_syntax = { git = "https://github.com/posit-dev/air", rev = "1fb34aa2eecc7ac187c2b661a9044c99e9551aaa" }
-biome_rowan = { git = "https://github.com/biomejs/biome", rev = "8c43bc0b620e0db4ec841ae20756acedcead9599" }
+air_r_parser = { git = "https://github.com/posit-dev/air", rev = "05a609d418aa70a88ea587ae029d15228e2c5c5c" }
+air_r_syntax = { git = "https://github.com/posit-dev/air", rev = "05a609d418aa70a88ea587ae029d15228e2c5c5c" }
+biome_rowan = { git = "https://github.com/biomejs/biome", rev = "9d3f750b8931f697f5839bdc2a033bfd8cccfe97" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 rozone_core = { path = "crates/rozone_core" }
