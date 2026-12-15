@@ -105,9 +105,9 @@
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/vscode": "1.100.0",
-    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
@@ -115,7 +115,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@posit-dev/positron": "^0.2.15"
+    "@posit-dev/positron": "^0.2.16"
   },
   "overrides": {
     "diff": "^9.0.0",
